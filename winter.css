@@ -1,0 +1,2 @@
+#winter-snow{position:fixed;inset:0;z-index:20;pointer-events:none;opacity:.72}
+@media(prefers-reduced-motion:reduce){#winter-snow{display:none}}
