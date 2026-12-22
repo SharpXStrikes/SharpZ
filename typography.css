@@ -1,0 +1,22 @@
+@font-face{font-family:Poppins;src:url("./Poppins-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Poppins;src:url("./Poppins-Medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Poppins;src:url("./Poppins-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:Poppins;src:url("./Poppins-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+:root{--body:"Poppins","Segoe UI",sans-serif;--pixel:var(--body)}
+body{font-family:var(--body);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+.hero h1{font-family:var(--body);font-size:clamp(54px,7.1vw,100px);font-weight:600;line-height:.98;letter-spacing:-.065em}
+.section-head h2,.about h2,.connect h2{font-family:var(--body);font-size:clamp(34px,4.5vw,60px);font-weight:600;line-height:1.12;letter-spacing:-.055em}
+.topbar .brand,footer .brand{font-family:var(--body);font-weight:700;letter-spacing:.035em}
+.eyebrow,.pre-title,.gamertag,.hero-bottom,.profile-top,.profile-stats div,footer p,footer small,footer>div a{font-family:var(--body);font-size:11px;font-weight:600;line-height:1.5;letter-spacing:.055em}
+.pre-title{font-size:12px}
+.intro,.about-copy p,.connect>p:not(.eyebrow){font-family:var(--body);font-weight:400;line-height:1.7}
+.pixel-button,.discord-button,.discord-link,.text-link,.outline-button,.theme-toggle,.nav-youtube{font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:.015em;line-height:1.3}
+.video-title{font-family:var(--body);font-size:clamp(24px,4vw,44px);font-weight:700;line-height:1.05;letter-spacing:-.05em}
+.video-side h3{font-family:var(--body);font-size:20px;font-weight:600;line-height:1.35;letter-spacing:-.035em}
+.video-tag,.scene-caption,.subscriber-caption,.live-indicator,.subscriber-card .eyebrow{font-family:var(--body);font-size:10px;font-weight:600;line-height:1.4;letter-spacing:.02em}
+@media(max-width:620px){
+  .hero h1{font-size:clamp(52px,12vw,76px);letter-spacing:-.06em}
+  .section-head h2,.about h2,.connect h2{font-size:clamp(34px,8vw,48px)}
+  .hero-bottom{font-size:9px}
+  .connect-actions .pixel-button,.discord-button{font-size:11px}
+}
