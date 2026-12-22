@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SharpX Client Launcher — SharpStrikes</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="typography.css?v=7">
+  <link rel="stylesheet" href="launcher.css">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=5">
+</head>
+<body class="launcher-page">
+  <header class="topbar">
+    <a class="brand" href="index.html#home"><img class="brand-mark" src="./favicon.svg?v=5" alt="" width="36" height="36"> SHARPSTRIKES<span class="brand-dot">_</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+    <nav id="site-nav">
+      <a href="index.html#videos">Videos</a>
+      <a href="launcher.html" aria-current="page">Launcher</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#connect">Connect</a>
+      <button class="theme-toggle" type="button" aria-label="Switch theme"><span class="theme-icon">☼</span><span class="theme-label">LIGHT MODE</span></button>
+      <a class="nav-youtube" href="https://www.youtube.com/@sharp_544" target="_blank" rel="noopener noreferrer">YouTube <span>↗</span></a>
+    </nav>
+  </header>
+  <main class="launcher-main">
+    <section class="launcher-hero">
+      <div class="launcher-mark" aria-hidden="true">✦</div>
+      <h1>SharpX <strong>Client</strong></h1>
+      <p class="launcher-description">Your Minecraft launcher from SharpStrikes. Get ready for your next adventure.</p>
+      <button class="launcher-download" type="button" id="launcher-download">
+        <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        Download for Windows
+      </button>
+      <p class="download-status" id="download-status" role="status"></p>
+    </section>
+  </main>
+  <footer><a class="brand" href="index.html#home"><img class="brand-mark" src="./favicon.svg?v=5" alt="" width="36" height="36"> SHARPSTRIKES<span class="brand-dot">_</span></a><small>© 2026 SHARPSTRIKES</small></footer>
+  <script src="launcher-config.js"></script>
+  <script src="launcher.js"></script>
+</body>
+</html>
