@@ -37,37 +37,7 @@ themeToggle.addEventListener('click', () => {
 });
 
 const subscriberCount = document.querySelector('#subscriber-count');
-const youtubeApiKey = window.SHARPSTRIKES_CONFIG?.youtubeApiKey?.trim();
-
-async function refreshSubscriberCount() {
-  if (!youtubeApiKey) {
-    subscriberCount.textContent = 'Add a YouTube API key to activate';
-    subscriberCount.closest('.subscriber-card').classList.add('needs-setup');
-    return;
-  }
-
-  try {
-    const endpoint = new URL('https://www.googleapis.com/youtube/v3/channels');
-    endpoint.search = new URLSearchParams({
-      part: 'statistics',
-      forHandle: '@sharp_544',
-      key: youtubeApiKey
-    });
-    const response = await fetch(endpoint);
-    if (!response.ok) throw new Error('YouTube did not return channel stats');
-    const data = await response.json();
-    const stats = data.items?.[0]?.statistics;
-    if (!stats || stats.hiddenSubscriberCount) throw new Error('Subscriber count is unavailable');
-    subscriberCount.textContent = Number(stats.subscriberCount).toLocaleString('en-US');
-    subscriberCount.closest('.subscriber-card').classList.remove('needs-setup');
-  } catch {
-    subscriberCount.textContent = 'Subscriber count temporarily unavailable';
-  }
-}
-
-refreshSubscriberCount();
-window.setInterval(refreshSubscriberCount, 120_000);
-
+subscriberCount.textContent = '10';
 const cursor = document.querySelector('.custom-cursor');
 const cursorRing = document.querySelector('.custom-cursor-ring');
 let cursorX = -100;
