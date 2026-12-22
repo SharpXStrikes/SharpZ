@@ -1,5 +1,5 @@
-const CACHE = 'sharpstrikes-app-v4';
-const FILES = ['./favicon.svg', './favicon.png', './', './index.html', './styles.css', './theme.css', './winter.css', './script.js?v=2', './config.js', './app.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './sharpstrikes-hero.jpg', './sharpstrikes-overworld.jpg', './sharpstrikes-profile.jpg'];
+const CACHE = 'sharpstrikes-app-v5';
+const FILES = ['./favicon.ico?v=5', './favicon.svg', './favicon.png', './', './index.html', './styles.css', './theme.css', './winter.css', './script.js?v=2', './config.js', './app.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './sharpstrikes-hero.jpg', './sharpstrikes-overworld.jpg', './sharpstrikes-profile.jpg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
 });
